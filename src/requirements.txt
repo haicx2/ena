@@ -1,0 +1,5 @@
+# Pipeline dependencies (install on top of the top-level requirements.txt, which score.py needs).
+# Tested with Python 3.12.16.
+polars==2.2.0
+scikit-learn==1.10.0
+python-docx==1.2.0

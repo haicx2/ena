@@ -1,0 +1,303 @@
+{
+  "train_rows": 48000,
+  "train_date_range": [
+    "2025-01-01",
+    "2025-10-31"
+  ],
+  "validation_rows": 12000,
+  "validation_date_range": [
+    "2025-11-01",
+    "2025-12-31"
+  ],
+  "december_rows": 31,
+  "duplicate_load_ids": 0,
+  "duplicate_rows_ignoring_id": 0,
+  "train_missing": {
+    "weight": 300,
+    "market_index": 374
+  },
+  "validation_missing": {
+    "weight": 165,
+    "market_index": 249
+  },
+  "negative_weight_rows": 292,
+  "negative_weight_abs_range": [
+    5000.0,
+    47500.0
+  ],
+  "positive_weight_range": [
+    5000.0,
+    47500.0
+  ],
+  "validation_negative_weight_rows": 145,
+  "weight_capped_at_47500_rows": 1191,
+  "rate_range": [
+    57.22,
+    25533.0
+  ],
+  "rate_median": 2030.76,
+  "distance_range": [
+    70.0,
+    3439.8
+  ],
+  "equipment_counts": {
+    "Dry Van": 27202,
+    "Flatbed": 8753,
+    "Reefer": 12045
+  },
+  "cities_train": 64,
+  "lanes_train": 4014,
+  "loads_per_lane_median": 10.0,
+  "cities_with_more_than_one_coordinate": 0,
+  "validation_new_cities": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "validation_rows_touching_new_city": 1447,
+  "validation_rows_on_unseen_lane": 1461,
+  "december_lane_loads_in_train": 32,
+  "label_outliers_high_ratio_gt_2": 340,
+  "label_outliers_low_ratio_lt_0_5": 337,
+  "label_outlier_share": 0.014104,
+  "high_outlier_ratio_median": 3.38828,
+  "low_outlier_ratio_median": 0.277499,
+  "corr_rate_distance": 0.908519,
+  "monthly": [
+    {
+      "month": 1,
+      "loads": 4918,
+      "median_rate": 1915.2,
+      "mean_market_index": 0.926696,
+      "mean_quote_signal": 2.068436
+    },
+    {
+      "month": 2,
+      "loads": 4337,
+      "median_rate": 1994.25,
+      "mean_market_index": 0.995997,
+      "mean_quote_signal": 2.09713
+    },
+    {
+      "month": 3,
+      "loads": 5036,
+      "median_rate": 2022.92,
+      "mean_market_index": 1.07288,
+      "mean_quote_signal": 2.179539
+    },
+    {
+      "month": 4,
+      "loads": 4819,
+      "median_rate": 2044.24,
+      "mean_market_index": 1.207649,
+      "mean_quote_signal": 1.963388
+    },
+    {
+      "month": 5,
+      "loads": 4913,
+      "median_rate": 2065.51,
+      "mean_market_index": 1.301452,
+      "mean_quote_signal": 1.912829
+    },
+    {
+      "month": 6,
+      "loads": 4783,
+      "median_rate": 2120.22,
+      "mean_market_index": 1.280316,
+      "mean_quote_signal": 2.296007
+    },
+    {
+      "month": 7,
+      "loads": 4912,
+      "median_rate": 2059.145,
+      "mean_market_index": 1.200893,
+      "mean_quote_signal": 1.922997
+    },
+    {
+      "month": 8,
+      "loads": 4759,
+      "median_rate": 2015.73,
+      "mean_market_index": 0.98148,
+      "mean_quote_signal": 2.0522
+    },
+    {
+      "month": 9,
+      "loads": 4670,
+      "median_rate": 2057.13,
+      "mean_market_index": 0.893039,
+      "mean_quote_signal": 2.199785
+    },
+    {
+      "month": 10,
+      "loads": 4853,
+      "median_rate": 2035.9,
+      "mean_market_index": 0.957502,
+      "mean_quote_signal": 1.942758
+    }
+  ],
+  "validation_monthly_market_index": [
+    {
+      "month": 11,
+      "loads": 5836,
+      "mean_market_index": 0.918716
+    },
+    {
+      "month": 12,
+      "loads": 6164,
+      "mean_market_index": 0.93469
+    }
+  ],
+  "rate_per_mile_by_equipment": [
+    {
+      "equipment": "Dry Van",
+      "rate_per_mile": 2.046203
+    },
+    {
+      "equipment": "Flatbed",
+      "rate_per_mile": 2.219683
+    },
+    {
+      "equipment": "Reefer",
+      "rate_per_mile": 2.31154
+    }
+  ],
+  "high_outlier_ratio_range": [
+    2.161285,
+    5.325711
+  ],
+  "low_outlier_ratio_range": [
+    0.167794,
+    0.474152
+  ],
+  "normal_ratio_range": [
+    0.808775,
+    1.246364
+  ],
+  "outlier_share_by_month_range": [
+    0.01262,
+    0.016485
+  ],
+  "outlier_share_by_equipment": [
+    {
+      "equipment": "Dry Van",
+      "share": 0.013528
+    },
+    {
+      "equipment": "Flatbed",
+      "share": 0.014509
+    },
+    {
+      "equipment": "Reefer",
+      "share": 0.01511
+    }
+  ],
+  "price_level_monthly_pct": [
+    {
+      "month": 1,
+      "level_pct": -5.267099,
+      "mean_market_index": 0.926585
+    },
+    {
+      "month": 2,
+      "level_pct": -3.958451,
+      "mean_market_index": 0.995897
+    },
+    {
+      "month": 3,
+      "level_pct": -0.429112,
+      "mean_market_index": 1.072882
+    },
+    {
+      "month": 4,
+      "level_pct": 0.070478,
+      "mean_market_index": 1.207278
+    },
+    {
+      "month": 5,
+      "level_pct": 2.41946,
+      "mean_market_index": 1.301387
+    },
+    {
+      "month": 6,
+      "level_pct": 4.782164,
+      "mean_market_index": 1.280346
+    },
+    {
+      "month": 7,
+      "level_pct": 1.916933,
+      "mean_market_index": 1.201086
+    },
+    {
+      "month": 8,
+      "level_pct": -1.179631,
+      "mean_market_index": 0.981373
+    },
+    {
+      "month": 9,
+      "level_pct": 0.448816,
+      "mean_market_index": 0.893131
+    },
+    {
+      "month": 10,
+      "level_pct": 0.768147,
+      "mean_market_index": 0.957266
+    }
+  ],
+  "quote_signal_monthly": [
+    {
+      "month": 1,
+      "corr_with_rate_per_mile": 0.996219,
+      "share_within_3pct_of_rate_per_mile": 0.994005
+    },
+    {
+      "month": 2,
+      "corr_with_rate_per_mile": 0.996141,
+      "share_within_3pct_of_rate_per_mile": 0.992991
+    },
+    {
+      "month": 3,
+      "corr_with_rate_per_mile": 0.996712,
+      "share_within_3pct_of_rate_per_mile": 0.993958
+    },
+    {
+      "month": 4,
+      "corr_with_rate_per_mile": -0.99319,
+      "share_within_3pct_of_rate_per_mile": 0.111719
+    },
+    {
+      "month": 5,
+      "corr_with_rate_per_mile": -0.993814,
+      "share_within_3pct_of_rate_per_mile": 0.104927
+    },
+    {
+      "month": 6,
+      "corr_with_rate_per_mile": 0.997037,
+      "share_within_3pct_of_rate_per_mile": 0.997246
+    },
+    {
+      "month": 7,
+      "corr_with_rate_per_mile": -0.993676,
+      "share_within_3pct_of_rate_per_mile": 0.097586
+    },
+    {
+      "month": 8,
+      "corr_with_rate_per_mile": -0.020411,
+      "share_within_3pct_of_rate_per_mile": 0.149009
+    },
+    {
+      "month": 9,
+      "corr_with_rate_per_mile": 0.99691,
+      "share_within_3pct_of_rate_per_mile": 0.995658
+    },
+    {
+      "month": 10,
+      "corr_with_rate_per_mile": -0.993761,
+      "share_within_3pct_of_rate_per_mile": 0.104127
+    }
+  ]
+}

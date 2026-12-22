@@ -1,0 +1,54 @@
+{
+  "training_rows": 48000,
+  "training_label_outliers_dropped": 677,
+  "trees_used": 502,
+  "fit_seconds_all_labeled_rows": 4.937173,
+  "predict_seconds_12000_rows": 0.086163,
+  "peak_memory_mb_predict_process": 215.800781,
+  "validation_predicted_rate": {
+    "min": 201.21,
+    "median": 2032.975,
+    "max": 6867.12,
+    "mean": 2353.281434
+  },
+  "december": {
+    "min": 811.13,
+    "max": 831.8,
+    "mean": 822.26871,
+    "by_weekday": [
+      {
+        "weekday": 1,
+        "predicted_rate": 816.2
+      },
+      {
+        "weekday": 2,
+        "predicted_rate": 823.28
+      },
+      {
+        "weekday": 3,
+        "predicted_rate": 828.53
+      },
+      {
+        "weekday": 4,
+        "predicted_rate": 831.8
+      },
+      {
+        "weekday": 5,
+        "predicted_rate": 827.15
+      },
+      {
+        "weekday": 6,
+        "predicted_rate": 817.49
+      },
+      {
+        "weekday": 7,
+        "predicted_rate": 811.13
+      }
+    ]
+  },
+  "december_lane_training_loads": {
+    "len": 32,
+    "median_rate": 848.61,
+    "median_dry_van_rate": 807.89
+  }
+}

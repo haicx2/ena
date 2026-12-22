@@ -1,0 +1,18 @@
+# environments
+.venv/
+.python/
+__pycache__/
+
+# private study page (not part of the submission)
+interview_prep.html
+
+# derived files the pipeline recreates
+data/parquet/
+models/
+
+# original downloads (copied into data/ with underscore names) and the task PDF
+/train-test.csv
+/validation.csv
+/validation-predictions-template.csv
+/december-chart-inputs.csv
+/freight-rate-ml-assessment-1-.pdf

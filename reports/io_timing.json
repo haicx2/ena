@@ -1,0 +1,8 @@
+{
+  "file": "train_test (48,000 rows)",
+  "csv_mb": 5.686601638793945,
+  "parquet_mb": 1.1834640502929688,
+  "pandas_read_csv_ms": 87.13250001892447,
+  "polars_read_csv_ms": 17.820999957621098,
+  "polars_read_parquet_ms": 7.913999725133181
+}

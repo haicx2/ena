@@ -1,0 +1,594 @@
+{
+  "split": {
+    "train_period": [
+      "2025-01-01",
+      "2025-08-31"
+    ],
+    "test_period": [
+      "2025-09-01",
+      "2025-10-31"
+    ],
+    "train_rows": 38477,
+    "test_rows": 9523,
+    "train_label_outliers_dropped": 533,
+    "test_label_outliers": 144,
+    "test_rows_on_lanes_unseen_in_train": 21
+  },
+  "holdout": {
+    "lane_median": {
+      "all_labels": {
+        "n": 9523,
+        "MAE": 197.825454,
+        "MedAE": 98.54,
+        "RMSE": 659.62434,
+        "MAPE_pct": 8.461199,
+        "median_log_bias": 0.007023
+      },
+      "clean_labels": {
+        "n": 9379,
+        "MAE": 143.517062,
+        "MedAE": 96.52,
+        "RMSE": 207.571707,
+        "MAPE_pct": 6.027809,
+        "median_log_bias": 0.007015
+      }
+    },
+    "lane_equipment_rpm": {
+      "all_labels": {
+        "n": 9523,
+        "MAE": 152.455069,
+        "MedAE": 58.76319,
+        "RMSE": 674.221099,
+        "MAPE_pct": 6.662793,
+        "median_log_bias": 0.007915
+      },
+      "clean_labels": {
+        "n": 9379,
+        "MAE": 96.762772,
+        "MedAE": 57.173365,
+        "RMSE": 228.078396,
+        "MAPE_pct": 4.171556,
+        "median_log_bias": 0.007911
+      }
+    },
+    "model": {
+      "all_labels": {
+        "n": 9523,
+        "MAE": 99.726613,
+        "MedAE": 28.706058,
+        "RMSE": 631.281958,
+        "MAPE_pct": 4.425515,
+        "median_log_bias": 0.007047
+      },
+      "clean_labels": {
+        "n": 9379,
+        "MAE": 43.715285,
+        "MedAE": 28.198713,
+        "RMSE": 64.863699,
+        "MAPE_pct": 1.910623,
+        "median_log_bias": 0.007047
+      }
+    }
+  },
+  "model_trees_used": 260,
+  "share_of_model_abs_error_from_outlier_labels": 0.568277,
+  "by_month": [
+    {
+      "month": 9,
+      "loads": 4670,
+      "outlier_labels": 64,
+      "MAE_lane_median": 200.49781,
+      "MAE_clean_lane_median": 150.960144,
+      "MAE_lane_equipment_rpm": 148.505042,
+      "MAE_clean_lane_equipment_rpm": 97.64681,
+      "MAE_model": 97.109632,
+      "MAE_clean_model": 45.836221
+    },
+    {
+      "month": 10,
+      "loads": 4853,
+      "outlier_labels": 80,
+      "MAE_lane_median": 195.253869,
+      "MAE_clean_lane_median": 136.334402,
+      "MAE_lane_equipment_rpm": 156.256145,
+      "MAE_clean_lane_equipment_rpm": 95.909666,
+      "MAE_model": 102.244911,
+      "MAE_clean_model": 41.668558
+    }
+  ],
+  "by_equipment": [
+    {
+      "equipment": "Dry Van",
+      "loads": 5360,
+      "outlier_labels": 85,
+      "MAE_lane_median": 165.646411,
+      "MAE_clean_lane_median": 106.222798,
+      "MAE_lane_equipment_rpm": 135.987831,
+      "MAE_clean_lane_equipment_rpm": 75.75295,
+      "MAE_model": 98.11286,
+      "MAE_clean_model": 37.495438
+    },
+    {
+      "equipment": "Flatbed",
+      "loads": 1770,
+      "outlier_labels": 24,
+      "MAE_lane_median": 179.303643,
+      "MAE_clean_lane_median": 141.306344,
+      "MAE_lane_equipment_rpm": 175.177827,
+      "MAE_clean_lane_equipment_rpm": 135.955785,
+      "MAE_model": 96.769252,
+      "MAE_clean_model": 56.377405
+    },
+    {
+      "equipment": "Reefer",
+      "loads": 2393,
+      "outlier_labels": 35,
+      "MAE_lane_median": 283.602002,
+      "MAE_clean_lane_median": 228.583711,
+      "MAE_lane_equipment_rpm": 172.532426,
+      "MAE_clean_lane_equipment_rpm": 114.742337,
+      "MAE_model": 105.528638,
+      "MAE_clean_model": 48.253723
+    }
+  ],
+  "by_distance_band": [
+    {
+      "distance_band": "0-250",
+      "loads": 550,
+      "outlier_labels": 6,
+      "MAE_lane_median": 39.687686,
+      "MAE_clean_lane_median": 31.391549,
+      "MAE_lane_equipment_rpm": 34.89672,
+      "MAE_clean_lane_equipment_rpm": 26.830015,
+      "MAE_model": 21.584803,
+      "MAE_clean_model": 13.123918
+    },
+    {
+      "distance_band": "1000-2000",
+      "loads": 2927,
+      "outlier_labels": 43,
+      "MAE_lane_median": 256.933231,
+      "MAE_clean_lane_median": 177.035166,
+      "MAE_lane_equipment_rpm": 196.485649,
+      "MAE_clean_lane_equipment_rpm": 114.057736,
+      "MAE_model": 135.507011,
+      "MAE_clean_model": 53.483345
+    },
+    {
+      "distance_band": "2000+",
+      "loads": 1534,
+      "outlier_labels": 21,
+      "MAE_lane_median": 373.779809,
+      "MAE_clean_lane_median": 287.429786,
+      "MAE_lane_equipment_rpm": 283.48859,
+      "MAE_clean_lane_equipment_rpm": 195.138848,
+      "MAE_model": 175.439162,
+      "MAE_clean_model": 85.859244
+    },
+    {
+      "distance_band": "250-500",
+      "loads": 1539,
+      "outlier_labels": 29,
+      "MAE_lane_median": 87.033553,
+      "MAE_clean_lane_median": 57.685893,
+      "MAE_lane_equipment_rpm": 69.906373,
+      "MAE_clean_lane_equipment_rpm": 40.119913,
+      "MAE_model": 48.250781,
+      "MAE_clean_model": 18.216879
+    },
+    {
+      "distance_band": "500-1000",
+      "loads": 2973,
+      "outlier_labels": 45,
+      "MAE_lane_median": 135.451443,
+      "MAE_clean_lane_median": 101.233996,
+      "MAE_lane_equipment_rpm": 105.975622,
+      "MAE_clean_lane_equipment_rpm": 71.097629,
+      "MAE_model": 66.536913,
+      "MAE_clean_model": 31.150192
+    }
+  ],
+  "worst_lanes_by_clean_MAPE": [
+    {
+      "pickup": "Phoenix",
+      "delivery": "Los Angeles",
+      "loads": 5,
+      "MAE_clean": 19.680569,
+      "MAPE_clean_pct": 9.438096,
+      "distance": 71.6
+    },
+    {
+      "pickup": "Chattanooga",
+      "delivery": "Atlanta",
+      "loads": 7,
+      "MAE_clean": 17.957941,
+      "MAPE_clean_pct": 7.164276,
+      "distance": 83.085714
+    },
+    {
+      "pickup": "Hartford",
+      "delivery": "Philadelphia",
+      "loads": 5,
+      "MAE_clean": 13.731829,
+      "MAPE_clean_pct": 6.334003,
+      "distance": 72.72
+    },
+    {
+      "pickup": "Memphis",
+      "delivery": "Charleston",
+      "loads": 5,
+      "MAE_clean": 75.411084,
+      "MAPE_clean_pct": 4.623007,
+      "distance": 676.96
+    },
+    {
+      "pickup": "Charleston",
+      "delivery": "Tulsa",
+      "loads": 5,
+      "MAE_clean": 108.643906,
+      "MAPE_clean_pct": 4.498359,
+      "distance": 1016.24
+    },
+    {
+      "pickup": "El Paso",
+      "delivery": "Lubbock",
+      "loads": 5,
+      "MAE_clean": 81.160444,
+      "MAPE_clean_pct": 4.234116,
+      "distance": 785.02
+    },
+    {
+      "pickup": "Montgomery",
+      "delivery": "Raleigh",
+      "loads": 5,
+      "MAE_clean": 66.237318,
+      "MAPE_clean_pct": 4.190105,
+      "distance": 681.74
+    },
+    {
+      "pickup": "Hartford",
+      "delivery": "New York",
+      "loads": 6,
+      "MAE_clean": 13.679225,
+      "MAPE_clean_pct": 4.011697,
+      "distance": 118.916667
+    },
+    {
+      "pickup": "Atlanta",
+      "delivery": "Philadelphia",
+      "loads": 5,
+      "MAE_clean": 85.410689,
+      "MAPE_clean_pct": 3.973565,
+      "distance": 933.82
+    },
+    {
+      "pickup": "Baton Rouge",
+      "delivery": "Lubbock",
+      "loads": 7,
+      "MAE_clean": 53.677284,
+      "MAPE_clean_pct": 3.926102,
+      "distance": 517.628571
+    }
+  ],
+  "lanes_with_5plus_clean_test_loads": 559,
+  "rolling_origin": [
+    {
+      "train_before": "2025-07-01",
+      "test_until": "2025-09-01",
+      "test_rows": 9671,
+      "MAE_lane_equipment_rpm": 176.848004,
+      "MAE_clean_lane_equipment_rpm": 125.940158,
+      "bias_lane_equipment_rpm": 0.0076,
+      "MAE_model": 105.055062,
+      "MAE_clean_model": 53.087859,
+      "bias_model": 0.006489
+    },
+    {
+      "train_before": "2025-08-01",
+      "test_until": "2025-10-01",
+      "test_rows": 9429,
+      "MAE_lane_equipment_rpm": 158.325106,
+      "MAE_clean_lane_equipment_rpm": 108.494745,
+      "bias_lane_equipment_rpm": -0.003942,
+      "MAE_model": 93.864059,
+      "MAE_clean_model": 43.170389,
+      "bias_model": -0.003666
+    },
+    {
+      "train_before": "2025-09-01",
+      "test_until": "2025-11-01",
+      "test_rows": 9523,
+      "MAE_lane_equipment_rpm": 152.455069,
+      "MAE_clean_lane_equipment_rpm": 96.762772,
+      "bias_lane_equipment_rpm": 0.007915,
+      "MAE_model": 99.726613,
+      "MAE_clean_model": 43.715285,
+      "bias_model": 0.007047
+    }
+  ],
+  "seeds": [
+    {
+      "seed": 0,
+      "MAE": 99.726613,
+      "MedAE": 28.706058,
+      "MAPE_pct": 4.425515
+    },
+    {
+      "seed": 1,
+      "MAE": 99.821746,
+      "MedAE": 29.153488,
+      "MAPE_pct": 4.434539
+    },
+    {
+      "seed": 2,
+      "MAE": 99.449448,
+      "MedAE": 28.563452,
+      "MAPE_pct": 4.423346
+    },
+    {
+      "seed": 3,
+      "MAE": 99.582561,
+      "MedAE": 28.514303,
+      "MAPE_pct": 4.421247
+    },
+    {
+      "seed": 4,
+      "MAE": 99.863302,
+      "MedAE": 29.157906,
+      "MAPE_pct": 4.431312
+    }
+  ],
+  "ablations": [
+    {
+      "variant": "final model",
+      "MAE_Jul": 105.055062,
+      "MAE_clean_Jul": 53.087859,
+      "MAE_Aug": 93.864059,
+      "MAE_clean_Aug": 43.170389,
+      "MAE_Sep": 99.726613,
+      "MAE_clean_Sep": 43.715285,
+      "MAE_mean": 99.548578,
+      "MAE_clean_mean": 46.657844
+    },
+    {
+      "variant": "no outlier cleaning",
+      "MAE_Jul": 115.351387,
+      "MAE_clean_Jul": 63.502809,
+      "MAE_Aug": 104.463065,
+      "MAE_clean_Aug": 53.917815,
+      "MAE_Sep": 110.566474,
+      "MAE_clean_Sep": 54.825377,
+      "MAE_mean": 110.126975,
+      "MAE_clean_mean": 57.415334
+    },
+    {
+      "variant": "no cleaning + absolute-error loss",
+      "MAE_Jul": 107.454861,
+      "MAE_clean_Jul": 55.473924,
+      "MAE_Aug": 98.149823,
+      "MAE_clean_Aug": 47.595686,
+      "MAE_Sep": 101.692066,
+      "MAE_clean_Sep": 45.734861,
+      "MAE_mean": 102.43225,
+      "MAE_clean_mean": 49.60149
+    },
+    {
+      "variant": "+ market_index",
+      "MAE_Jul": 107.015593,
+      "MAE_clean_Jul": 55.007653,
+      "MAE_Aug": 154.579157,
+      "MAE_clean_Aug": 104.661654,
+      "MAE_Sep": 171.021239,
+      "MAE_clean_Sep": 116.049243,
+      "MAE_mean": 144.205329,
+      "MAE_clean_mean": 91.906183
+    },
+    {
+      "variant": "+ quote_signal",
+      "MAE_Jul": 127.507247,
+      "MAE_clean_Jul": 76.019712,
+      "MAE_Aug": 116.000812,
+      "MAE_clean_Aug": 65.80995,
+      "MAE_Sep": 90.418278,
+      "MAE_clean_Sep": 34.368292,
+      "MAE_mean": 111.308779,
+      "MAE_clean_mean": 58.732651
+    },
+    {
+      "variant": "+ market_index + quote_signal",
+      "MAE_Jul": 113.34216,
+      "MAE_clean_Jul": 61.568816,
+      "MAE_Aug": 127.764944,
+      "MAE_clean_Aug": 77.594793,
+      "MAE_Sep": 147.257959,
+      "MAE_clean_Sep": 91.959856,
+      "MAE_mean": 129.455021,
+      "MAE_clean_mean": 77.041155
+    },
+    {
+      "variant": "+ days_since_start (trend)",
+      "MAE_Jul": 203.082934,
+      "MAE_clean_Jul": 152.543135,
+      "MAE_Aug": 92.73457,
+      "MAE_clean_Aug": 42.029383,
+      "MAE_Sep": 108.0663,
+      "MAE_clean_Sep": 52.181505,
+      "MAE_mean": 134.627935,
+      "MAE_clean_mean": 82.251341
+    },
+    {
+      "variant": "- day_of_week",
+      "MAE_Jul": 107.81126,
+      "MAE_clean_Jul": 55.901665,
+      "MAE_Aug": 96.492735,
+      "MAE_clean_Aug": 45.823439,
+      "MAE_Sep": 101.984173,
+      "MAE_clean_Sep": 45.976168,
+      "MAE_mean": 102.096056,
+      "MAE_clean_mean": 49.233758
+    },
+    {
+      "variant": "- weight",
+      "MAE_Jul": 122.676193,
+      "MAE_clean_Jul": 70.954197,
+      "MAE_Aug": 115.174243,
+      "MAE_clean_Aug": 64.698471,
+      "MAE_Sep": 122.003262,
+      "MAE_clean_Sep": 66.216187,
+      "MAE_mean": 119.951233,
+      "MAE_clean_mean": 67.289618
+    }
+  ],
+  "hyperparameter_check": [
+    {
+      "change": "final settings",
+      "MAE": 99.726613,
+      "MAE_clean": 43.715285
+    },
+    {
+      "change": "{'learning_rate': 0.1}",
+      "MAE": 99.850452,
+      "MAE_clean": 43.817706
+    },
+    {
+      "change": "{'max_leaf_nodes': 63}",
+      "MAE": 100.019753,
+      "MAE_clean": 44.012315
+    },
+    {
+      "change": "{'max_leaf_nodes': 15}",
+      "MAE": 99.49406,
+      "MAE_clean": 43.477558
+    },
+    {
+      "change": "{'min_samples_leaf': 50}",
+      "MAE": 99.6119,
+      "MAE_clean": 43.615192
+    },
+    {
+      "change": "{'max_iter': 1500, 'n_iter_no_change': 50}",
+      "MAE": 99.713901,
+      "MAE_clean": 43.714432
+    }
+  ],
+  "random_split_comparison": [
+    {
+      "variant": "final model",
+      "random_split_MAE": 120.45672,
+      "random_split_MAE_clean": 67.911633,
+      "time_split_mean_MAE": 99.548578
+    },
+    {
+      "variant": "+ market_index",
+      "random_split_MAE": 105.979764,
+      "random_split_MAE_clean": 53.249992,
+      "time_split_mean_MAE": 144.205329
+    },
+    {
+      "variant": "+ quote_signal",
+      "random_split_MAE": 99.727906,
+      "random_split_MAE_clean": 46.98087,
+      "time_split_mean_MAE": 111.308779
+    }
+  ],
+  "unseen_city_simulation": [
+    {
+      "held_out_cities": [
+        "Providence",
+        "Austin",
+        "Albuquerque",
+        "Kansas City",
+        "Detroit",
+        "Dallas",
+        "Amarillo",
+        "Lubbock"
+      ],
+      "new_city_rows": 1740,
+      "MAE_seen": 99.395937,
+      "MAE_new_city": 105.248231,
+      "MAE_clean_seen": 43.441113,
+      "MAE_clean_new_city": 49.248445
+    },
+    {
+      "held_out_cities": [
+        "Little Rock",
+        "Lubbock",
+        "St. Louis",
+        "Nashville",
+        "Richmond",
+        "Dayton",
+        "Lexington",
+        "Montgomery"
+      ],
+      "new_city_rows": 2411,
+      "MAE_seen": 102.716142,
+      "MAE_new_city": 93.905684,
+      "MAE_clean_seen": 46.383046,
+      "MAE_clean_new_city": 38.840115
+    },
+    {
+      "held_out_cities": [
+        "Buffalo",
+        "Little Rock",
+        "El Paso",
+        "Albuquerque",
+        "Providence",
+        "Tulsa",
+        "Bakersfield",
+        "Richmond"
+      ],
+      "new_city_rows": 2267,
+      "MAE_seen": 95.888877,
+      "MAE_new_city": 115.920574,
+      "MAE_clean_seen": 42.665448,
+      "MAE_clean_new_city": 51.23842
+    }
+  ],
+  "permutation_importance_log_MAE": [
+    {
+      "feature": "distance",
+      "importance": 0.714196,
+      "std": 0.003537
+    },
+    {
+      "feature": "equipment_code",
+      "importance": 0.044029,
+      "std": 0.000293
+    },
+    {
+      "feature": "weight",
+      "importance": 0.015154,
+      "std": 0.000154
+    },
+    {
+      "feature": "pickup_lat",
+      "importance": 0.003718,
+      "std": 6.6e-05
+    },
+    {
+      "feature": "delivery_lat",
+      "importance": 0.003713,
+      "std": 7e-05
+    },
+    {
+      "feature": "pickup_lon",
+      "importance": 0.002605,
+      "std": 6.9e-05
+    },
+    {
+      "feature": "delivery_lon",
+      "importance": 0.002079,
+      "std": 4e-05
+    },
+    {
+      "feature": "day_of_week",
+      "importance": 0.001757,
+      "std": 4.1e-05
+    }
+  ],
+  "timing": {
+    "fit_seconds_on_train_split": 4.899909,
+    "predict_seconds_on_test_split": 0.113336,
+    "peak_memory_mb_evaluate_process": 286.347656
+  }
+}
